@@ -1,3 +1,5 @@
+**Live site:** [https://gerardrecinto.github.io/signal-harbor/](https://gerardrecinto.github.io/signal-harbor/)
+
 <p align="center">
   <img src="docs/assets/logo.svg" alt="Signal Harbor logo" width="820">
 </p>
